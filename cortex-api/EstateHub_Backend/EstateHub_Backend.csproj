@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!--
+    The host: controllers, wiring and configuration. It owns no rules of its
+    own — everything it does comes from BusinessLayer.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EstateHub.Backend</RootNamespace>
+    <AssemblyName>EstateHub.Backend</AssemblyName>
+    <UserSecretsId>5097a7c3-5859-4ecf-b606-d0157741cd0e</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.11">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <!--
+    Photographs uploaded on this machine stay on this machine. Published along
+    with the code, they land in the server's uploads folder as if they belonged
+    there — and a deployment that replaces that folder with this one's takes
+    the server's own photographs away. The folder itself (and its README) is
+    still published, so the server always has somewhere to write.
+  -->
+  <ItemGroup>
+    <Content Update="wwwroot\uploads\*\**" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessLayer\BusinessLayer.csproj" />
+    <ProjectReference Include="..\DataAccessLayer\DataAccessLayer.csproj" />
+    <ProjectReference Include="..\Utility\Utility.csproj" />
+  </ItemGroup>
+
+</Project>

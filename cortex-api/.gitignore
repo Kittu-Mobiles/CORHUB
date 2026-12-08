@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Local configuration — connection strings and signing keys belong here,
+# and this file must never be committed.
+appsettings.Local.json
+appsettings.*.Local.json
+*.local.json
+
+# Logs and databases
+*.log
+*.mdf
+*.ldf
+*.ndf
+
+# Real developer settings — copy appsettings.Development.example.json instead.
+appsettings.Development.json
+
+# Uploaded files kept out of source control.
+EstateHub_Backend/wwwroot/uploads/*
+!EstateHub_Backend/wwwroot/uploads/.gitkeep

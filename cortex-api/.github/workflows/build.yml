@@ -1,0 +1,33 @@
+name: build
+
+on:
+  push:
+    branches: [main, master, develop]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Restore
+        run: dotnet restore EstateHub_Backend/EstateHub_Backend.sln
+
+      - name: Build
+        run: dotnet build EstateHub_Backend/EstateHub_Backend.sln --configuration Release --no-restore
+
+      # Fails the build if a model change has no matching migration — the
+      # commonest way a deployment breaks on this kind of project.
+      - name: Check migrations are up to date
+        run: |
+          dotnet tool install --global dotnet-ef --version 8.0.11
+          dotnet ef migrations has-pending-model-changes \
+            --project DataAccessLayer/DataAccessLayer.csproj \
+            --startup-project EstateHub_Backend/EstateHub_Backend.csproj

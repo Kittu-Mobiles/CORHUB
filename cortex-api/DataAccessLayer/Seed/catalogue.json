@@ -1,0 +1,1545 @@
+{
+  "groups": [
+    {
+      "id": "home",
+      "name": "Property & Construction",
+      "blurb": "Buy, sell and rent property, PGs and hostels, builders, architects and interiors.",
+      "icon": "home",
+      "accent": "var(--green)",
+      "tint": "var(--green-bg)",
+      "line": "var(--green-line)",
+      "sort": 0
+    },
+    {
+      "id": "home-services",
+      "name": "Home Services & Repairs",
+      "blurb": "Cleaning, movers, repairs, painting, pest control, domestic help and care at home.",
+      "icon": "wrench",
+      "accent": "var(--lavender)",
+      "tint": "var(--lavender-bg)",
+      "line": "var(--lavender-line)",
+      "sort": 1
+    },
+    {
+      "id": "education",
+      "name": "Education & Careers",
+      "blurb": "Playschools to colleges, tuitions, coaching, studying abroad and careers.",
+      "icon": "book",
+      "accent": "var(--amethyst)",
+      "tint": "var(--amethyst-bg)",
+      "line": "var(--amethyst-line)",
+      "sort": 2
+    },
+    {
+      "id": "events",
+      "name": "Events, Travel & Lifestyle",
+      "blurb": "Weddings and parties, caterers, photographers, venues, beauty, fitness and travel.",
+      "icon": "calendar",
+      "accent": "var(--magenta)",
+      "tint": "var(--magenta-bg)",
+      "line": "var(--magenta-line)",
+      "sort": 3
+    },
+    {
+      "id": "services",
+      "name": "Business, Finance & Dealers",
+      "blurb": "Loans, accountants, lawyers, security, product dealers and rentals.",
+      "icon": "briefcase",
+      "accent": "var(--rust)",
+      "tint": "var(--rust-bg)",
+      "line": "var(--rust-line)",
+      "sort": 4
+    }
+  ],
+  "sections": [
+    {
+      "group": "home",
+      "name": "Real Estate",
+      "sort": 0
+    },
+    {
+      "group": "home",
+      "name": "Home Improvement",
+      "sort": 1
+    },
+    {
+      "group": "home-services",
+      "name": "Home Services",
+      "sort": 2
+    },
+    {
+      "group": "home-services",
+      "name": "Repair & Service",
+      "sort": 3
+    },
+    {
+      "group": "education",
+      "name": "Playschools",
+      "sort": 4
+    },
+    {
+      "group": "education",
+      "name": "Schools",
+      "sort": 5
+    },
+    {
+      "group": "education",
+      "name": "Tuitions",
+      "sort": 6
+    },
+    {
+      "group": "education",
+      "name": "Entrance Exams",
+      "sort": 7
+    },
+    {
+      "group": "education",
+      "name": "Colleges",
+      "sort": 8
+    },
+    {
+      "group": "education",
+      "name": "Study Abroad",
+      "sort": 9
+    },
+    {
+      "group": "education",
+      "name": "Job Training",
+      "sort": 10
+    },
+    {
+      "group": "education",
+      "name": "Placement Consultants",
+      "sort": 11
+    },
+    {
+      "group": "education",
+      "name": "Visa & Immigration",
+      "sort": 12
+    },
+    {
+      "group": "events",
+      "name": "Wedding & Events",
+      "sort": 13
+    },
+    {
+      "group": "events",
+      "name": "Personal Services",
+      "sort": 14
+    },
+    {
+      "group": "services",
+      "name": "Business & Finance",
+      "sort": 15
+    },
+    {
+      "group": "services",
+      "name": "Product Dealers",
+      "sort": 16
+    }
+  ],
+  "categories": [
+    {
+      "id": "buy-sell",
+      "group": "home",
+      "section": "Real Estate",
+      "name": "Property for Sale",
+      "tagline": "Find your dream home, own it today.",
+      "icon": "tag",
+      "featured": true,
+      "tileLabel": null,
+      "route": "/listings/all",
+      "sort": 0,
+      "services": [
+        "Residential property for sale",
+        "Apartments and flats for sale",
+        "Individual houses and villas for sale",
+        "Plots and land for sale",
+        "Agricultural land",
+        "Commercial property for sale"
+      ]
+    },
+    {
+      "id": "rent",
+      "group": "home",
+      "section": "Real Estate",
+      "name": "Property Rentals",
+      "tagline": "The perfect rental, just for you.",
+      "icon": "key",
+      "featured": true,
+      "tileLabel": null,
+      "route": "/listings/house",
+      "sort": 1,
+      "services": [
+        "Apartments and flats for rent",
+        "Individual houses and villas for rent",
+        "Residential property for rent",
+        "Service apartments for rent",
+        "Guest house for rent",
+        "Office and co-working space"
+      ]
+    },
+    {
+      "id": "resale",
+      "group": "home",
+      "section": "Real Estate",
+      "name": "Resale Properties",
+      "tagline": "Great homes, better deals, smart buys.",
+      "icon": "refresh",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 2,
+      "services": [
+        "Individual houses and villas for resale",
+        "Apartments and flats for resale",
+        "Residential property for resale",
+        "Plots for resale"
+      ]
+    },
+    {
+      "id": "other-accommodation",
+      "group": "home",
+      "section": "Real Estate",
+      "name": "Other Accommodation",
+      "tagline": "Comfortable stays, hassle-free living.",
+      "icon": "bed",
+      "featured": false,
+      "tileLabel": null,
+      "route": "/rooms",
+      "sort": 3,
+      "services": [
+        "Paying guests",
+        "Men's hostel",
+        "Women's hostel",
+        "Working professional hostels",
+        "Roommates and flatmates"
+      ]
+    },
+    {
+      "id": "packers-movers",
+      "group": "home-services",
+      "section": "Home Services",
+      "name": "Packers and Movers",
+      "tagline": "Shifting house, office or vehicle.",
+      "icon": "truck",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 4,
+      "services": [
+        "House shifting service",
+        "Local packers and movers",
+        "Intercity packers and movers",
+        "Office relocation",
+        "Car transport service",
+        "Bike transport service"
+      ]
+    },
+    {
+      "id": "domestic-help",
+      "group": "home-services",
+      "section": "Home Services",
+      "name": "Domestic Help",
+      "tagline": "Cooks, maids and childcare at home.",
+      "icon": "care",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 5,
+      "services": [
+        "Cooks",
+        "Maids and housekeeping",
+        "Baby sitters",
+        "New born care",
+        "Elderly companions"
+      ]
+    },
+    {
+      "id": "patient-care",
+      "group": "home-services",
+      "section": "Home Services",
+      "name": "Patient Care",
+      "tagline": "Trained attendants and nursing at home.",
+      "icon": "heart",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 6,
+      "services": [
+        "Home attendant",
+        "Home nurse",
+        "Post operative care",
+        "Palliative care",
+        "Physiotherapy at home"
+      ]
+    },
+    {
+      "id": "cleaning",
+      "group": "home-services",
+      "section": "Home Services",
+      "name": "Cleaning Services",
+      "tagline": "Deep cleaning for homes and offices.",
+      "icon": "broom",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 7,
+      "services": [
+        "Home deep cleaning",
+        "Office cleaning",
+        "Sofa and carpet cleaning",
+        "Bathroom cleaning",
+        "Water tank cleaning",
+        "Post-construction cleaning"
+      ]
+    },
+    {
+      "id": "pest-control",
+      "group": "home-services",
+      "section": "Home Services",
+      "name": "Pest Control",
+      "tagline": "Termites, cockroaches, mosquitoes and rodents.",
+      "icon": "bug",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 8,
+      "services": [
+        "General pest control",
+        "Termite treatment",
+        "Cockroach control",
+        "Bed bug treatment",
+        "Rodent control"
+      ]
+    },
+    {
+      "id": "construction",
+      "group": "home",
+      "section": "Home Improvement",
+      "name": "Building Construction",
+      "tagline": "Contractors for new builds and renovation.",
+      "icon": "hammer",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 9,
+      "services": [
+        "Construction companies",
+        "Residential construction",
+        "Commercial construction",
+        "Building renovation",
+        "Building fabrication"
+      ]
+    },
+    {
+      "id": "architects",
+      "group": "home",
+      "section": "Home Improvement",
+      "name": "Architects",
+      "tagline": "Plans, elevations and structural design.",
+      "icon": "ruler",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 10,
+      "services": [
+        "Residential architects",
+        "Commercial architects",
+        "Structural design",
+        "Landscape architects",
+        "Vaastu consultants"
+      ]
+    },
+    {
+      "id": "interiors",
+      "group": "home",
+      "section": "Home Improvement",
+      "name": "Interior Designers",
+      "tagline": "Kitchens, wardrobes and full-home interiors.",
+      "icon": "sofa",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 11,
+      "services": [
+        "Modular kitchen",
+        "Bedroom interiors",
+        "Living room interiors",
+        "Office interiors",
+        "False ceiling",
+        "Wardrobe design"
+      ]
+    },
+    {
+      "id": "painting",
+      "group": "home-services",
+      "section": "Home Services",
+      "name": "Painting Contractors",
+      "tagline": "Interior and exterior painting.",
+      "icon": "brush",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 12,
+      "services": [
+        "House painting",
+        "Interior painting",
+        "Exterior painting",
+        "Waterproofing",
+        "Texture and wall art"
+      ]
+    },
+    {
+      "id": "appliance-repair",
+      "group": "home-services",
+      "section": "Repair & Service",
+      "name": "Appliance Repair",
+      "tagline": "AC, fridge, washing machine and TV.",
+      "icon": "wrench",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 13,
+      "services": [
+        "AC repair and service",
+        "Refrigerator repair",
+        "Washing machine repair",
+        "TV repair",
+        "Microwave repair",
+        "Water purifier service"
+      ]
+    },
+    {
+      "id": "electronics-repair",
+      "group": "home-services",
+      "section": "Repair & Service",
+      "name": "Electronics Repair",
+      "tagline": "Phones, laptops and computers.",
+      "icon": "device",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 14,
+      "services": [
+        "Mobile phone repair",
+        "Laptop repair",
+        "Computer repair",
+        "Printer repair",
+        "CCTV installation"
+      ]
+    },
+    {
+      "id": "other-repair",
+      "group": "home-services",
+      "section": "Repair & Service",
+      "name": "Other Repair & Services",
+      "tagline": "Reliable fixes for every repair need.",
+      "icon": "bolt",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 15,
+      "services": [
+        "Air compressor repair",
+        "Fire fighting equipment repair",
+        "Fitness equipment repair",
+        "Printing machine repair",
+        "Water tank repair and maintenance",
+        "Plumbers and electricians"
+      ]
+    },
+    {
+      "id": "playschools",
+      "group": "education",
+      "section": "Playschools",
+      "name": "Playschools",
+      "tagline": "Find the right playschool for your child.",
+      "icon": "child",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 20,
+      "services": [
+        "Play groups",
+        "Pre-nursery",
+        "Nursery",
+        "Lower KG",
+        "Upper KG",
+        "Montessori and daycare"
+      ]
+    },
+    {
+      "id": "cbse",
+      "group": "education",
+      "section": "Schools",
+      "name": "CBSE",
+      "tagline": "Empowering young minds, shaping future leaders.",
+      "icon": "school",
+      "featured": true,
+      "tileLabel": "Schools",
+      "route": null,
+      "sort": 21,
+      "services": [
+        "Primary schools",
+        "High schools",
+        "Higher secondary schools"
+      ]
+    },
+    {
+      "id": "matriculation",
+      "group": "education",
+      "section": "Schools",
+      "name": "Matriculation",
+      "tagline": "Building strong foundations for a bright future.",
+      "icon": "school",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 22,
+      "services": [
+        "Primary schools",
+        "High schools",
+        "Higher secondary schools"
+      ]
+    },
+    {
+      "id": "icse",
+      "group": "education",
+      "section": "Schools",
+      "name": "ICSE",
+      "tagline": "Fostering excellence, nurturing future innovators.",
+      "icon": "school",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 23,
+      "services": [
+        "Primary schools",
+        "High schools",
+        "Higher secondary schools"
+      ]
+    },
+    {
+      "id": "state-board",
+      "group": "education",
+      "section": "Schools",
+      "name": "State Board",
+      "tagline": "Enriching education for lifelong success.",
+      "icon": "school",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 24,
+      "services": [
+        "Primary schools",
+        "High schools",
+        "Higher secondary schools"
+      ]
+    },
+    {
+      "id": "home-tuitions",
+      "group": "education",
+      "section": "Tuitions",
+      "name": "Home Tuitions",
+      "tagline": "Top classes for home tuition students.",
+      "icon": "book",
+      "featured": true,
+      "tileLabel": "Tuitions",
+      "route": null,
+      "sort": 25,
+      "services": [
+        "CBSE home tuitions",
+        "ICSE home tuitions",
+        "IGCSE home tuitions",
+        "IB home tuitions",
+        "ISC home tuitions"
+      ]
+    },
+    {
+      "id": "class-x",
+      "group": "education",
+      "section": "Tuitions",
+      "name": "Class X",
+      "tagline": "Excel in Class X with expert guidance.",
+      "icon": "book",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 26,
+      "services": [
+        "Maths",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Hindi"
+      ]
+    },
+    {
+      "id": "class-xi-xii",
+      "group": "education",
+      "section": "Tuitions",
+      "name": "Class XI & XII",
+      "tagline": "Focused coaching, paving the way to your dream future.",
+      "icon": "book",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 27,
+      "services": [
+        "Chemistry",
+        "Biology",
+        "Accounts",
+        "Economics",
+        "Zoology"
+      ]
+    },
+    {
+      "id": "other-classes",
+      "group": "education",
+      "section": "Tuitions",
+      "name": "Other Classes",
+      "tagline": "Find tuitions for every standard.",
+      "icon": "book",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 28,
+      "services": [
+        "1st to 5th standard",
+        "6th to 8th standard",
+        "9th standard",
+        "Abacus coaching",
+        "NIOS coaching"
+      ]
+    },
+    {
+      "id": "eng-med-exams",
+      "group": "education",
+      "section": "Entrance Exams",
+      "name": "Engineering and Medical",
+      "tagline": "Top-notch coaching for engineering and medical entrance exams.",
+      "icon": "target",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 29,
+      "services": [
+        "NEET entrance coaching",
+        "IIT JEE coaching",
+        "NDA coaching"
+      ]
+    },
+    {
+      "id": "mgmt-intl-exams",
+      "group": "education",
+      "section": "Entrance Exams",
+      "name": "Management and International",
+      "tagline": "Expert coaching for management and international exams.",
+      "icon": "target",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 30,
+      "services": [
+        "CAT coaching",
+        "GMAT coaching",
+        "IELTS coaching",
+        "PTE coaching"
+      ]
+    },
+    {
+      "id": "civil-services",
+      "group": "education",
+      "section": "Entrance Exams",
+      "name": "Civil Services and Government",
+      "tagline": "Specialised coaching for civil services and government exams.",
+      "icon": "target",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 31,
+      "services": [
+        "IAS coaching",
+        "UPSC coaching",
+        "SSC coaching",
+        "Bank exam coaching"
+      ]
+    },
+    {
+      "id": "law-design-exams",
+      "group": "education",
+      "section": "Entrance Exams",
+      "name": "Law, Design and Others",
+      "tagline": "Turn your ambitions into admissions.",
+      "icon": "target",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 32,
+      "services": [
+        "CLAT coaching",
+        "NID coaching",
+        "GATE coaching"
+      ]
+    },
+    {
+      "id": "engineering-colleges",
+      "group": "education",
+      "section": "Colleges",
+      "name": "Engineering",
+      "tagline": "Specialised programmes in engineering and technology.",
+      "icon": "gear",
+      "featured": true,
+      "tileLabel": "Colleges",
+      "route": null,
+      "sort": 33,
+      "services": [
+        "BE",
+        "BTech",
+        "ME",
+        "MTech",
+        "B Arch"
+      ]
+    },
+    {
+      "id": "management-colleges",
+      "group": "education",
+      "section": "Colleges",
+      "name": "Management",
+      "tagline": "Empowering future leaders with expert management training.",
+      "icon": "briefcase",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 34,
+      "services": [
+        "MBA",
+        "BBA",
+        "Hotel management",
+        "PGDM",
+        "BBM"
+      ]
+    },
+    {
+      "id": "medical-colleges",
+      "group": "education",
+      "section": "Colleges",
+      "name": "Medical",
+      "tagline": "Essential training for careers in healthcare and medicine.",
+      "icon": "heart",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 35,
+      "services": [
+        "MBBS",
+        "Nursing",
+        "Pharmacy",
+        "Dental",
+        "Paramedical"
+      ]
+    },
+    {
+      "id": "aviation-colleges",
+      "group": "education",
+      "section": "Colleges",
+      "name": "Aviation",
+      "tagline": "World-class training for a career in aviation.",
+      "icon": "plane",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 36,
+      "services": [
+        "Aircraft maintenance engineering",
+        "Airline and airport management",
+        "Cabin crew training",
+        "Pilot job training",
+        "Airport ground staff training"
+      ]
+    },
+    {
+      "id": "study-uk",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in UK",
+      "tagline": "Top universities, courses and scholarships in the UK.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 37,
+      "services": [
+        "Why study in the UK",
+        "Top universities in the UK",
+        "Popular courses in the UK",
+        "Top scholarships for the UK"
+      ]
+    },
+    {
+      "id": "study-usa",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in USA",
+      "tagline": "Top universities, popular courses and scholarships in the USA.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 38,
+      "services": [
+        "Why study in the USA",
+        "Top universities in the USA",
+        "Popular courses in the USA",
+        "Top scholarships for the USA"
+      ]
+    },
+    {
+      "id": "study-germany",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in Germany",
+      "tagline": "Universities, courses and scholarships in Germany.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 39,
+      "services": [
+        "Why study in Germany",
+        "Top universities in Germany",
+        "Popular courses in Germany",
+        "Top scholarships for Germany"
+      ]
+    },
+    {
+      "id": "study-australia",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in Australia",
+      "tagline": "Top universities and courses in Australia.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 40,
+      "services": [
+        "Why study in Australia",
+        "Top universities in Australia",
+        "Popular courses in Australia",
+        "Top scholarships for Australia"
+      ]
+    },
+    {
+      "id": "professional-training",
+      "group": "education",
+      "section": "Job Training",
+      "name": "Professional Trainings",
+      "tagline": "Specialised job-oriented courses for a successful career.",
+      "icon": "trend",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 41,
+      "services": [
+        "Content writing",
+        "Nutrition and dietetics",
+        "Agricultural courses",
+        "Makeup courses",
+        "Share marketing"
+      ]
+    },
+    {
+      "id": "programming",
+      "group": "education",
+      "section": "Job Training",
+      "name": "Programming",
+      "tagline": "Essential programming skills for the tech-driven world.",
+      "icon": "device",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 42,
+      "services": [
+        "PHP",
+        "Digital marketing",
+        "SAP training",
+        "Advanced C",
+        "Perl programming"
+      ]
+    },
+    {
+      "id": "analytics",
+      "group": "education",
+      "section": "Job Training",
+      "name": "Analytics",
+      "tagline": "Expertise in data and analytics for decision-making.",
+      "icon": "bars",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 43,
+      "services": [
+        "Power BI",
+        "Big data",
+        "Data science",
+        "Google Analytics",
+        "Deep learning"
+      ]
+    },
+    {
+      "id": "placement-eng",
+      "group": "education",
+      "section": "Placement Consultants",
+      "name": "Engineering",
+      "tagline": "Specialised placements for engineering professionals.",
+      "icon": "gear",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 44,
+      "services": [
+        "Mechanical",
+        "IT engineering",
+        "Civil engineering",
+        "Electrical engineering",
+        "Architect"
+      ]
+    },
+    {
+      "id": "placement-business",
+      "group": "education",
+      "section": "Placement Consultants",
+      "name": "Business",
+      "tagline": "Top placement opportunities in the corporate sector.",
+      "icon": "briefcase",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 45,
+      "services": [
+        "HR jobs consultants",
+        "Marketing jobs",
+        "Financial services",
+        "Banking",
+        "Insurance"
+      ]
+    },
+    {
+      "id": "placement-health",
+      "group": "education",
+      "section": "Placement Consultants",
+      "name": "Healthcare",
+      "tagline": "Connect with top healthcare job opportunities.",
+      "icon": "heart",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 46,
+      "services": [
+        "Doctors jobs",
+        "Nursing jobs",
+        "Pharmaceutical jobs"
+      ]
+    },
+    {
+      "id": "placement-industry",
+      "group": "education",
+      "section": "Placement Consultants",
+      "name": "Industry-Specific",
+      "tagline": "Tailored placements across industries.",
+      "icon": "truck",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 47,
+      "services": [
+        "FMCG",
+        "Hotel industry jobs",
+        "Real estate jobs",
+        "BPO and call centre jobs",
+        "Driver"
+      ]
+    },
+    {
+      "id": "international-schools",
+      "group": "education",
+      "section": "Schools",
+      "name": "International Schools",
+      "tagline": "Global curricula for a wider world.",
+      "icon": "school",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 60,
+      "services": [
+        "IB schools",
+        "IGCSE schools",
+        "Cambridge schools"
+      ]
+    },
+    {
+      "id": "online-tutors",
+      "group": "education",
+      "section": "Tuitions",
+      "name": "Online Tutors",
+      "tagline": "Learn from the right tutor, wherever you are.",
+      "icon": "device",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 61,
+      "services": [
+        "School subjects online",
+        "Spoken English online",
+        "Coding for kids",
+        "Exam preparation online"
+      ]
+    },
+    {
+      "id": "universities",
+      "group": "education",
+      "section": "Colleges",
+      "name": "Universities",
+      "tagline": "Degrees, research and campus life in one place.",
+      "icon": "school",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 62,
+      "services": [
+        "State universities",
+        "Private universities",
+        "Deemed universities",
+        "Central universities"
+      ]
+    },
+    {
+      "id": "degree-colleges",
+      "group": "education",
+      "section": "Colleges",
+      "name": "Degree Colleges",
+      "tagline": "Arts, science and commerce degrees near you.",
+      "icon": "book",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 63,
+      "services": [
+        "B.Sc",
+        "B.Com",
+        "BA",
+        "BCA",
+        "M.Sc",
+        "M.Com"
+      ]
+    },
+    {
+      "id": "study-canada",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in Canada",
+      "tagline": "Universities, colleges and scholarships in Canada.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 64,
+      "services": [
+        "Why study in Canada",
+        "Top universities in Canada",
+        "Popular courses in Canada",
+        "Top scholarships for Canada"
+      ]
+    },
+    {
+      "id": "study-ireland",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in Ireland",
+      "tagline": "Universities, courses and scholarships in Ireland.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 65,
+      "services": [
+        "Why study in Ireland",
+        "Top universities in Ireland",
+        "Popular courses in Ireland",
+        "Top scholarships for Ireland"
+      ]
+    },
+    {
+      "id": "study-new-zealand",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in New Zealand",
+      "tagline": "Universities and courses in New Zealand.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 66,
+      "services": [
+        "Why study in New Zealand",
+        "Top universities in New Zealand",
+        "Popular courses in New Zealand",
+        "Top scholarships for New Zealand"
+      ]
+    },
+    {
+      "id": "study-france",
+      "group": "education",
+      "section": "Study Abroad",
+      "name": "Study Abroad in France",
+      "tagline": "Universities, courses and scholarships in France.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 67,
+      "services": [
+        "Why study in France",
+        "Top universities in France",
+        "Popular courses in France",
+        "Top scholarships for France"
+      ]
+    },
+    {
+      "id": "language-training",
+      "group": "education",
+      "section": "Job Training",
+      "name": "Language Training",
+      "tagline": "Speak with confidence, at work and abroad.",
+      "icon": "book",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 68,
+      "services": [
+        "Spoken English",
+        "IELTS preparation",
+        "German",
+        "French",
+        "Japanese"
+      ]
+    },
+    {
+      "id": "certification-training",
+      "group": "education",
+      "section": "Job Training",
+      "name": "Professional Certifications",
+      "tagline": "Certificates employers look for.",
+      "icon": "shield-check",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 69,
+      "services": [
+        "PMP",
+        "AWS",
+        "Microsoft Azure",
+        "Tally",
+        "CA and CMA coaching"
+      ]
+    },
+    {
+      "id": "student-visa",
+      "group": "education",
+      "section": "Visa & Immigration",
+      "name": "Student Visa",
+      "tagline": "Guidance for your student visa, step by step.",
+      "icon": "plane",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 70,
+      "services": [
+        "F1 visa (USA)",
+        "UK student visa",
+        "Canada study permit",
+        "Australia student visa",
+        "Schengen student visa"
+      ]
+    },
+    {
+      "id": "work-visa-consultation",
+      "group": "education",
+      "section": "Visa & Immigration",
+      "name": "Work Visa Consultation",
+      "tagline": "Consultants for work-related visas.",
+      "icon": "briefcase",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 71,
+      "services": [
+        "H-1B consultation",
+        "UK skilled worker visa",
+        "Canada work permit",
+        "Germany opportunity card"
+      ]
+    },
+    {
+      "id": "visitor-visa",
+      "group": "education",
+      "section": "Visa & Immigration",
+      "name": "Visitor and Other Visas",
+      "tagline": "Visitor, dependent and other visa help.",
+      "icon": "globe",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 72,
+      "services": [
+        "Visitor visa",
+        "Dependent visa",
+        "PR consultation"
+      ]
+    },
+    {
+      "id": "career-counselling",
+      "group": "education",
+      "section": "Placement Consultants",
+      "name": "Career Counselling",
+      "tagline": "Choose the right stream, course and career.",
+      "icon": "target",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 73,
+      "services": [
+        "Career guidance after 10th",
+        "Career guidance after 12th",
+        "Psychometric tests",
+        "Stream selection"
+      ]
+    },
+    {
+      "id": "resume-services",
+      "group": "education",
+      "section": "Placement Consultants",
+      "name": "Resume and Interview Services",
+      "tagline": "Be ready before the interview.",
+      "icon": "doc",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 74,
+      "services": [
+        "Resume writing",
+        "LinkedIn profile",
+        "Interview preparation",
+        "Mock interviews"
+      ]
+    },
+    {
+      "id": "loans",
+      "group": "services",
+      "section": "Business & Finance",
+      "name": "Loans",
+      "tagline": "Home, personal, business and vehicle loans.",
+      "icon": "coin",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 48,
+      "services": [
+        "Home loans",
+        "Personal loans",
+        "Business loans",
+        "Vehicle loans",
+        "Loan against property",
+        "Education loans"
+      ]
+    },
+    {
+      "id": "security",
+      "group": "services",
+      "section": "Business & Finance",
+      "name": "Security Services",
+      "tagline": "Guards, bouncers and surveillance.",
+      "icon": "shield",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 49,
+      "services": [
+        "Security guards",
+        "Housekeeping staff",
+        "Bouncers",
+        "CCTV surveillance",
+        "Event security"
+      ]
+    },
+    {
+      "id": "accountants",
+      "group": "services",
+      "section": "Business & Finance",
+      "name": "Chartered Accountants",
+      "tagline": "GST, audit, filing and company setup.",
+      "icon": "doc",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 50,
+      "services": [
+        "GST registration and filing",
+        "Income tax filing",
+        "Company registration",
+        "Audit services",
+        "Bookkeeping"
+      ]
+    },
+    {
+      "id": "lawyers",
+      "group": "services",
+      "section": "Business & Finance",
+      "name": "Advocates & Lawyers",
+      "tagline": "Property, family and corporate law.",
+      "icon": "scale",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 51,
+      "services": [
+        "Property lawyers",
+        "Family lawyers",
+        "Corporate lawyers",
+        "Criminal lawyers",
+        "Documentation and registration"
+      ]
+    },
+    {
+      "id": "catering",
+      "group": "events",
+      "section": "Wedding & Events",
+      "name": "Catering Services",
+      "tagline": "Weddings, parties and corporate events.",
+      "icon": "plate",
+      "featured": true,
+      "tileLabel": null,
+      "route": null,
+      "sort": 52,
+      "services": [
+        "Wedding catering",
+        "Veg catering",
+        "Non-veg catering",
+        "Corporate catering",
+        "Birthday party catering"
+      ]
+    },
+    {
+      "id": "event-organisers",
+      "group": "events",
+      "section": "Wedding & Events",
+      "name": "Event Organisers",
+      "tagline": "Planning, décor and management.",
+      "icon": "calendar",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 53,
+      "services": [
+        "Wedding planners",
+        "Event management companies",
+        "Birthday party organisers",
+        "Baby shower organisers",
+        "Corporate event management"
+      ]
+    },
+    {
+      "id": "photographers",
+      "group": "events",
+      "section": "Wedding & Events",
+      "name": "Photographers",
+      "tagline": "Candid, wedding and event photography.",
+      "icon": "camera",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 54,
+      "services": [
+        "Wedding photographers",
+        "Candid photographers",
+        "Event photographers",
+        "Baby photographers",
+        "Videographers"
+      ]
+    },
+    {
+      "id": "venues",
+      "group": "events",
+      "section": "Wedding & Events",
+      "name": "Venues & Halls",
+      "tagline": "Marriage halls, banquets and lawns.",
+      "icon": "land",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 55,
+      "services": [
+        "Marriage halls",
+        "Banquet halls",
+        "Party halls",
+        "Convention centres",
+        "Open lawns"
+      ]
+    },
+    {
+      "id": "beauty",
+      "group": "events",
+      "section": "Personal Services",
+      "name": "Beauty & Salon",
+      "tagline": "Salons, spas and bridal makeup.",
+      "icon": "scissors",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 56,
+      "services": [
+        "Beauty parlours",
+        "Bridal makeup",
+        "Mens salon",
+        "Spa and massage centres",
+        "Home salon service"
+      ]
+    },
+    {
+      "id": "vehicle-rentals",
+      "group": "events",
+      "section": "Personal Services",
+      "name": "Vehicle Rentals",
+      "tagline": "Cars, tempo travellers and buses.",
+      "icon": "car",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 57,
+      "services": [
+        "Car rentals",
+        "Self-drive cars",
+        "Tempo traveller hire",
+        "Bus hire",
+        "Bike rentals"
+      ]
+    },
+    {
+      "id": "tour-operators",
+      "group": "events",
+      "section": "Personal Services",
+      "name": "Tours & Travels",
+      "tagline": "Holiday packages and ticketing.",
+      "icon": "plane",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 58,
+      "services": [
+        "Holiday packages",
+        "Pilgrimage tours",
+        "Honeymoon packages",
+        "Corporate travel",
+        "Visa and ticketing"
+      ]
+    },
+    {
+      "id": "fitness",
+      "group": "events",
+      "section": "Personal Services",
+      "name": "Health & Fitness",
+      "tagline": "Gyms, yoga and personal trainers.",
+      "icon": "heart",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 59,
+      "services": [
+        "Gyms and fitness centres",
+        "Yoga classes",
+        "Personal trainers",
+        "Zumba and dance fitness",
+        "Diet and nutrition"
+      ]
+    },
+    {
+      "id": "appliance-dealers",
+      "group": "services",
+      "section": "Product Dealers",
+      "name": "Home Appliance Dealers",
+      "tagline": "Quality appliances for a smarter home.",
+      "icon": "device",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 16,
+      "services": [
+        "Air cooler dealers",
+        "Electric chimney dealers",
+        "TV dealers",
+        "Washing machine dealers",
+        "Refrigerator dealers"
+      ]
+    },
+    {
+      "id": "product-dealers",
+      "group": "services",
+      "section": "Product Dealers",
+      "name": "Product Dealers",
+      "tagline": "Trusted products, reliable dealers.",
+      "icon": "tag",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 17,
+      "services": [
+        "Generator dealers",
+        "Inverter dealers",
+        "Security system dealers",
+        "Solar product dealers",
+        "UPS dealers"
+      ]
+    },
+    {
+      "id": "other-dealers",
+      "group": "services",
+      "section": "Product Dealers",
+      "name": "Other Dealers",
+      "tagline": "Your go-to source for essential products.",
+      "icon": "truck",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 18,
+      "services": [
+        "Air compressor dealers",
+        "Furniture dealers",
+        "New car dealers",
+        "Motor cycle dealers",
+        "Vending machine dealers"
+      ]
+    },
+    {
+      "id": "rental-services",
+      "group": "services",
+      "section": "Product Dealers",
+      "name": "Rental Services",
+      "tagline": "Rent with ease, live without the outlay.",
+      "icon": "refresh",
+      "featured": false,
+      "tileLabel": null,
+      "route": null,
+      "sort": 19,
+      "services": [
+        "AC rentals",
+        "Audio visual equipment rentals",
+        "Computer rentals",
+        "Generator rentals",
+        "Inverter rentals",
+        "Furniture rentals"
+      ]
+    }
+  ]
+}
